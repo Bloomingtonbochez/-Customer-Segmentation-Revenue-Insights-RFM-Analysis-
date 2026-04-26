@@ -1,0 +1,2 @@
+# -Customer-Segmentation-Revenue-Insights-RFM-Analysis-
+This project focuses on customer segmentation using analysis. Goal is to identify high-value customers, at-risk customers, and overall customer behavior pattern to support  business decisions.  Using SQL Server for data transformation and Power BI for visualization, the project builds a complete pipeline from raw data to an interactive dashboard.
